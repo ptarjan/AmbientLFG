@@ -24,6 +24,8 @@ Blizzard's search box is not text matching. For keystones it is a key-*range* fi
 
 The filter keeps applying once you close the window, which is why the `/alfg` window always names the search it is currently watching.
 
+The API findings behind this (kstrings, the search box, activity IDs) are in [NOTES.md](NOTES.md).
+
 ## Usage
 
 1. Open the Group Finder, set up the search you want, and run it once
